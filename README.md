@@ -1,5 +1,7 @@
 # Monitor Hidrológico da Amazônia
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=amazon-river-levels)
+
 [Abrir o monitor](https://thiagosfsilva.github.io/amazon-hydro-monitor/).
 O painel compara níveis diários em 23 estações da ANA com o ciclo sazonal de
 1980–2010 e com anos de cheia e seca. Cada estação informa a data da última
